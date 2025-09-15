@@ -1,0 +1,128 @@
+/* Custom styles for the React Query presentation */
+
+/* Live code editor styling */
+.prism-code {
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+
+/* Reset button hover effect */
+.reset-button:hover {
+  background: #ff5252 !important;
+  transform: scale(1.05);
+  transition: all 0.2s ease;
+}
+
+/* Live editor header */
+.live-editor-header {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  border-radius: 8px 8px 0 0;
+}
+
+/* Live preview styling */
+.prism-live-editor {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.prism-live-preview {
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  padding: 16px;
+  background: #f8f9fa;
+  min-height: 100px;
+}
+
+/* Error styling */
+.prism-live-error {
+  background: #fee;
+  color: #c53030;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* Slide content styling */
+.slide-content {
+  padding: 20px;
+}
+
+/* Code pane styling */
+.code-pane {
+  font-size: 16px !important;
+  line-height: 1.5 !important;
+}
+
+/* Custom button styling for live examples */
+button {
+  background: #007acc;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #005a9e;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Input styling for live examples */
+input {
+  border: 1px solid #ddd;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #007acc;
+  box-shadow: 0 0 0 2px rgba(0, 122, 204, 0.2);
+}
+
+/* List styling for todo examples */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .prism-code {
+    font-size: 12px !important;
+  }
+
+  .code-pane {
+    font-size: 14px !important;
+  }
+}
+.border {
+  border: 1px solid rgb(252, 105, 134);
+}
